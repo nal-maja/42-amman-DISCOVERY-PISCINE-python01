@@ -1,0 +1,5 @@
+# Replace 0 with your age.
+age = 0
+my_age = age + 42
+
+print(my_age)
